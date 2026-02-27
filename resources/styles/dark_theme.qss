@@ -1,0 +1,349 @@
+/* =============================================
+   WallMusic v2.1.0 - Catppuccin Mocha Theme
+   ============================================= */
+
+* {
+    font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+}
+
+/* ====== 标题栏 ====== */
+QWidget#titleBar { background: transparent; }
+
+QLabel#titleLabel {
+    color: #cdd6f4; font-size: 13px; font-weight: bold;
+}
+
+QPushButton#settingsBtn {
+    background-color: transparent; color: #6c7086;
+    border: none; border-radius: 14px; font-size: 15px;
+}
+QPushButton#settingsBtn:hover {
+    background-color: #313244; color: #cdd6f4;
+}
+
+QPushButton#winBtnMin {
+    background-color: #f9e2af; border: none; border-radius: 7px;
+}
+QPushButton#winBtnMin:hover { background-color: #fab387; }
+
+QPushButton#winBtnClose {
+    background-color: #f38ba8; border: none; border-radius: 7px;
+}
+QPushButton#winBtnClose:hover { background-color: #eba0ac; }
+
+/* ====== 卡片 ====== */
+QFrame#wallpaperCard, QFrame#musicCard {
+    background-color: #252536;
+    border-radius: 14px;
+    border: 1px solid #2e2e42;
+}
+
+QLabel#cardTitle {
+    color: #cdd6f4; font-size: 13px; font-weight: bold;
+}
+
+/* ====== 壁纸预览 ====== */
+QLabel#wallpaperPreview {
+    background-color: #1e1e2e; border-radius: 10px;
+    color: #585b70; font-size: 11px;
+}
+
+/* ====== 自动徽章 ====== */
+QLabel#autoBadge {
+    font-size: 10px; padding: 2px 8px; border-radius: 4px;
+}
+
+/* ====== 歌曲信息 ====== */
+QLabel#songName {
+    color: #cdd6f4; font-size: 15px; font-weight: bold;
+}
+QLabel#artistName { color: #a6adc8; font-size: 11px; }
+QLabel#comment { color: #6c7086; font-size: 10px; font-style: italic; }
+QLabel#timeLabel { color: #585b70; font-size: 10px; }
+QLabel#volValue { color: #585b70; font-size: 10px; }
+QLabel#statusLabel, QLabel#musicStatus { font-size: 10px; color: #585b70; }
+
+/* ====== 壁纸按钮 ====== */
+QPushButton#changeBtn {
+    background-color: #363649; color: #a6e3a1;
+    border: 1px solid #3e3e55; border-radius: 8px;
+    font-size: 11px; font-weight: bold; padding: 4px 10px;
+}
+QPushButton#changeBtn:hover {
+    background-color: #3e3e55; border-color: #a6e3a1;
+}
+QPushButton#changeBtn:pressed {
+    background-color: #a6e3a1; color: #1e1e2e;
+}
+QPushButton#changeBtn:disabled {
+    background-color: #2a2a3c; color: #45475a; border-color: #2a2a3c;
+}
+
+/* ====== 播放按钮 ====== */
+QPushButton#playBtn {
+    background-color: #89b4fa;
+    border: none;
+    border-radius: 30px;
+}
+QPushButton#playBtn:hover { background-color: #74c7ec; }
+QPushButton#playBtn:pressed { background-color: #b4befe; }
+QPushButton#playBtn:disabled { background-color: #363649; }
+
+/* ====== 下一首按钮 ====== */
+QPushButton#nextBtn {
+    background-color: #363649;
+    border: 1px solid #3e3e55;
+    border-radius: 22px;
+}
+QPushButton#nextBtn:hover {
+    background-color: #3e3e55; border-color: #89b4fa;
+}
+QPushButton#nextBtn:disabled {
+    background-color: #2a2a3c; border-color: #2a2a3c;
+}
+
+/* ====== 进度滑块 ====== */
+QSlider#progressSlider::groove:horizontal {
+    background: #313244; height: 3px; border-radius: 1px;
+}
+QSlider#progressSlider::handle:horizontal {
+    background: #89b4fa; width: 10px; height: 10px;
+    margin: -4px 0; border-radius: 5px;
+}
+QSlider#progressSlider::handle:horizontal:hover {
+    background: #74c7ec; width: 14px; height: 14px;
+    margin: -6px 0; border-radius: 7px;
+}
+QSlider#progressSlider::sub-page:horizontal {
+    background: #89b4fa; border-radius: 1px;
+}
+
+/* ====== 音量滑块 ====== */
+QSlider#volumeSlider::groove:horizontal {
+    background: #313244; height: 3px; border-radius: 1px;
+}
+QSlider#volumeSlider::handle:horizontal {
+    background: #a6e3a1; width: 10px; height: 10px;
+    margin: -4px 0; border-radius: 5px;
+}
+QSlider#volumeSlider::sub-page:horizontal {
+    background: #a6e3a1; border-radius: 1px;
+}
+
+/* ====== 设置对话框 ====== */
+QDialog#settingsDialog {
+    background-color: #1e1e2e; border: 1px solid #313244;
+}
+QLabel#settingsTitle { color: #cdd6f4; }
+
+QTabWidget#settingsTabs::pane {
+    background-color: #252536; border: 1px solid #2e2e42;
+    border-radius: 10px; top: -1px;
+}
+QTabWidget#settingsTabs QTabBar::tab {
+    background-color: #1e1e2e; color: #6c7086; border: none;
+    padding: 8px 16px; margin-right: 2px;
+    border-top-left-radius: 8px; border-top-right-radius: 8px;
+    font-size: 12px;
+}
+QTabWidget#settingsTabs QTabBar::tab:selected {
+    background-color: #252536; color: #cdd6f4;
+}
+QTabWidget#settingsTabs QTabBar::tab:hover { color: #bac2de; }
+
+QLineEdit {
+    background-color: #1e1e2e; color: #cdd6f4;
+    border: 1px solid #3e3e55; border-radius: 8px;
+    padding: 6px 10px; font-size: 12px;
+    selection-background-color: #45475a;
+}
+QLineEdit:focus { border-color: #89b4fa; }
+
+QSpinBox {
+    background-color: #1e1e2e; color: #cdd6f4;
+    border: 1px solid #3e3e55; border-radius: 8px;
+    padding: 4px 8px; font-size: 12px;
+}
+QSpinBox::up-button, QSpinBox::down-button {
+    background-color: #363649; border: none; width: 18px;
+}
+
+QComboBox {
+    background-color: #1e1e2e; color: #cdd6f4;
+    border: 1px solid #3e3e55; border-radius: 8px;
+    padding: 6px 10px; font-size: 12px;
+}
+QComboBox::drop-down { border: none; width: 28px; }
+QComboBox QAbstractItemView {
+    background-color: #252536; color: #cdd6f4;
+    border: 1px solid #3e3e55; selection-background-color: #363649;
+    border-radius: 6px; padding: 4px;
+}
+
+/* ====== 开关 ====== */
+QCheckBox#toggleSwitch {
+    color: #cdd6f4; font-size: 12px; spacing: 10px;
+}
+QCheckBox#toggleSwitch::indicator {
+    width: 40px; height: 22px; border-radius: 11px;
+    background-color: #45475a; border: none;
+}
+QCheckBox#toggleSwitch::indicator:checked { background-color: #89b4fa; }
+QCheckBox#toggleSwitch::indicator:hover { background-color: #585b70; }
+QCheckBox#toggleSwitch::indicator:checked:hover { background-color: #74c7ec; }
+
+/* ====== 对话框按钮 ====== */
+QPushButton#saveBtn {
+    background-color: #89b4fa; color: #1e1e2e;
+    border: none; border-radius: 8px;
+    font-weight: bold; font-size: 12px;
+}
+QPushButton#saveBtn:hover { background-color: #74c7ec; }
+
+QPushButton#cancelBtn {
+    background-color: #363649; color: #bac2de;
+    border: 1px solid #3e3e55; border-radius: 8px; font-size: 12px;
+}
+QPushButton#cancelBtn:hover { background-color: #45475a; }
+
+QPushButton#resetBtn {
+    background-color: transparent; color: #f9e2af;
+    border: 1px solid #f9e2af; border-radius: 8px; font-size: 11px;
+}
+QPushButton#resetBtn:hover { background-color: #f9e2af; color: #1e1e2e; }
+
+/* ====== 提示 ====== */
+QToolTip {
+    background-color: #313244; color: #cdd6f4;
+    border: 1px solid #45475a; border-radius: 6px;
+    padding: 4px 8px; font-size: 11px;
+}
+
+/* ====== [#20] 歌词行 ====== */
+QLabel#lyricLine {
+    background: transparent;
+}
+
+/* ====== [#20] 封面 ====== */
+QLabel#coverLabel {
+    background-color: #252536;
+    border-radius: 14px;
+}
+
+/* ====== [#20] 表单标签 ====== */
+QLabel#formLabel {
+    color: #e0e4f0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ====== [#20] 提示标签 ====== */
+QLabel#hintLabel {
+    color: #9399b2;
+    font-size: 10px;
+}
+
+/* ====== [#20] 版本标签 ====== */
+QLabel#versionLabel {
+    color: #6c7086;
+    font-size: 10px;
+}
+
+/* ====== [#20] 数据库信息标签 ====== */
+QLabel#dbInfoLabel {
+    color: #a6e3a1;
+    font-size: 11px;
+}
+
+/* ====== [#20] 分隔线 ====== */
+QFrame#separator {
+    background-color: #3e3e55;
+    max-height: 1px;
+}
+
+/* =============================================
+   WallMusic v2.2.0 - 对比度修复 + 新组件
+   ============================================= */
+
+/* ── 对比度修复: 所有辅助文字 ≥ 4.5:1 ── */
+QLabel#statusLabel, QLabel#musicStatus {
+    font-size: 10px;
+    color: #8c8fa8;
+}
+QLabel#timeLabel {
+    color: #8c8fa8;
+    font-size: 10px;
+}
+QLabel#volValue {
+    color: #8c8fa8;
+    font-size: 10px;
+}
+QLabel#comment {
+    color: #9399b2;
+    font-size: 10px;
+    font-style: italic;
+}
+
+/* ── 播放源选择栏 ── */
+QPushButton#sourceBtn {
+    background-color: #2a2a3c;
+    color: #9399b2;
+    border: 1px solid #363649;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+}
+QPushButton#sourceBtn:hover {
+    background-color: #363649;
+    color: #cdd6f4;
+    border-color: #45475a;
+}
+QPushButton#sourceBtn:checked {
+    background-color: #363649;
+    color: #89b4fa;
+    border-color: #89b4fa;
+}
+
+QLabel#plCountLabel {
+    color: #8c8fa8;
+    font-size: 10px;
+}
+
+/* ── 搜索按钮 ── */
+QPushButton#searchOpenBtn {
+    background-color: transparent;
+    color: #9399b2;
+    border: 1px solid #363649;
+    border-radius: 8px;
+    font-size: 16px;
+}
+QPushButton#searchOpenBtn:hover {
+    background-color: #313244;
+    color: #cdd6f4;
+    border-color: #89b4fa;
+}
+
+QPushButton#playlistManageBtn {
+    background-color: transparent;
+    color: #9399b2;
+    border: 1px solid #363649;
+    border-radius: 6px;
+    font-size: 14px;
+}
+QPushButton#playlistManageBtn:hover {
+    background-color: #313244;
+    color: #cdd6f4;
+    border-color: #89b4fa;
+}
+
+/* ── 歌词行 ── */
+QLabel#lyricLine {
+    background: transparent;
+}
+
+/* ── 封面 ── */
+QLabel#coverLabel {
+    background-color: #252536;
+    border-radius: 14px;
+}
